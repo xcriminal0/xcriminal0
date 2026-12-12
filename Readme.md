@@ -1,8 +1,3 @@
-<!--Banner-->
-![Kiran1689 Banner Image](./list.png)
-
-
-
 
 
 <!--Header Name-->
